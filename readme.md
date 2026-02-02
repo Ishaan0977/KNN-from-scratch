@@ -52,6 +52,7 @@ k = 3
 ## How to Run
 
 ```bash
-python knn.py```
+python knn.py
+```
 
 Author: Ishaan Sharma
